@@ -1,0 +1,15 @@
+[submodule "AI"]
+	path = AI
+	url = https://github.com/ssungni/AI.git
+[submodule "Clustering"]
+	path = Clustering
+	url = https://github.com/ssungni/Clustering.git
+[submodule "minibinder_project"]
+	path = minibinder_project
+	url = https://github.com/ssungni/minibinder_project.git
+[submodule "ssungni.github.io"]
+	path = ssungni.github.io
+	url = https://github.com/ssungni/ssungni.gitHub.io.git
+[submodule "syspro"]
+	path = syspro
+	url = https://github.com/ssungni/syspro.git
